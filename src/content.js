@@ -79,6 +79,13 @@ export const projects = [
     stack: ['Bun/Node.js', 'OpenAI Whisper'],
   },
   {
+    name: 'Kansō',
+    context: 'Personal project',
+    summary:
+      'A Letterboxd-style log just for anime: half-star ratings, reviews, Top 5s and lists, with every season of a show grouped into one entry. It pulls show data from AniList, suggests what to watch next from what friends are watching, and sends push alerts when new episodes air. Deployed on Fly.io with a hosted Turso database.',
+    stack: ['Bun', 'TypeScript', 'React', 'Turso/libSQL', 'Web Push', 'Fly.io'],
+  },
+  {
     name: 'ZACH.OS',
     context: 'Personal project',
     summary: 'A JARVIS-style personal AI dashboard, built and deployed on my own time.',
@@ -100,7 +107,7 @@ export const education = [
 ];
 
 export const skills = [
-  { group: 'Languages and runtimes', items: ['JavaScript', 'Node.js', 'Bun', 'HTML/CSS'] },
+  { group: 'Languages and runtimes', items: ['JavaScript', 'TypeScript', 'Node.js', 'Bun', 'HTML/CSS'] },
   {
     group: 'Back end and data',
     items: ['Express', 'MongoDB aggregation pipelines', 'Socket.io', 'Turso/SQLite', 'node-schedule', 'Luxon'],
