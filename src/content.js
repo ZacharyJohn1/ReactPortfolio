@@ -11,7 +11,7 @@ export const profile = {
   shortName: 'Zach Schroeder',
   role: 'Full stack engineer, Austin, TX',
   portrait,
-  headline: 'I build real-time, AI-integrated tools on Node.js.',
+  headline: 'I build real-time, AI-integrated tools on Bun and Node.js.',
   intro:
     'I’m a full stack engineer with three years of building and running production systems end to end: real-time messaging, SMS and voice telephony, LLM agents with function calling, and analytics pipelines. I’m comfortable owning a system from architecture through deployment and day-to-day support.',
   email: 'zschroeder34@gmail.com',
@@ -28,7 +28,7 @@ export const work = [
     company: 'Foley Prep Inc.',
     location: 'remote',
     points: [
-      'Primary developer on four production systems that share one Node.js, Express, MongoDB and Socket.io foundation. I designed, built and operate all four.',
+      'Primary developer on four production systems that share one Bun/Node.js, Express, MongoDB and Socket.io foundation. I designed, built and operate all four.',
       'Integrated Twilio SMS and Voice, the Slack API, the OpenAI API and Mindbody into tools used daily by staff and clients.',
       'Restructured the application databases for roughly 40% faster queries.',
       'Cut storage costs 30% by migrating test resources to Google Cloud with custom Node.js scripts.',
@@ -49,7 +49,7 @@ export const projects = [
     context: 'Staff AI communication hub, Foley Prep',
     summary:
       'A unified SMS and voice inbox. A Socket.io event layer broadcasts threads, typing indicators and call state to every staff dashboard, and calls happen in the browser through the Twilio Voice SDK with hold, mute and TwiML routing. Its AI copilot uses OpenAI function calling across 15+ internal tools, with per-role permission checks and PII controls. A knowledge base extracts Q&A from resolved threads through an approval workflow.',
-    stack: ['Node.js', 'Express', 'MongoDB', 'Socket.io', 'Twilio', 'OpenAI API'],
+    stack: ['Bun/Node.js', 'Express', 'MongoDB', 'Socket.io', 'Twilio', 'OpenAI API'],
   },
   {
     name: 'Chati',
@@ -70,13 +70,13 @@ export const projects = [
     context: 'Analytics dashboard, Foley Prep',
     summary:
       'Revenue, attendance, services, conversions and purchases as year-over-year and month-over-month views, broken down by location, staff, session type and payment method. Built on MongoDB aggregation pipelines with cursor-based pagination and a daily-refresh cache that falls back to the live API for custom ranges.',
-    stack: ['MongoDB', 'Node.js', 'Mindbody API'],
+    stack: ['MongoDB', 'Bun/Node.js', 'Mindbody API'],
   },
   {
     name: 'Lisan',
     context: 'Session recorder, Foley Prep',
     summary: 'Records tutoring sessions, then transcribes and summarizes the audio.',
-    stack: ['Node.js', 'OpenAI Whisper'],
+    stack: ['Bun/Node.js', 'OpenAI Whisper'],
   },
   {
     name: 'ZACH.OS',
