@@ -107,7 +107,7 @@ export const education = [
 ];
 
 export const skills = [
-  { group: 'Languages and runtimes', items: ['JavaScript', 'Node.js', 'Bun', 'HTML/CSS'] },
+  { group: 'Languages and runtimes', items: ['JavaScript', 'TypeScript', 'Node.js', 'Bun', 'HTML/CSS'] },
   {
     group: 'Back end and data',
     items: ['Express', 'MongoDB aggregation pipelines', 'Socket.io', 'Turso/SQLite', 'node-schedule', 'Luxon'],
