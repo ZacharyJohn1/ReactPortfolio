@@ -8,7 +8,10 @@ export default function Projects({ projects }) {
             key={project.name}
             className={project.placeholder ? 'project is-placeholder' : 'project'}
           >
-            <h3>{project.name}</h3>
+            <div>
+              <h3>{project.name}</h3>
+              {project.context && <p className="project__context">{project.context}</p>}
+            </div>
             <div>
               <p className="project__summary">{project.summary}</p>
               {project.stack?.length > 0 && (

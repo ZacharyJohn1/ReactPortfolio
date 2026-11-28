@@ -39,8 +39,7 @@ export default function Work({ work, education, skills }) {
                 <li key={item.school}>
                   <strong>{item.credential}</strong>
                   <span>
-                    {item.school}, {item.location}
-                    {item.dates ? `, ${item.dates}` : ''}
+                    {[item.school, item.location, item.dates].filter(Boolean).join(', ')}
                   </span>
                 </li>
               ))}

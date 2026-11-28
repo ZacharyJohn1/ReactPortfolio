@@ -343,11 +343,17 @@ a:hover {
 
 .project {
   display: grid;
-  grid-template-columns: var(--dates-col) minmax(0, 1fr) auto;
+  grid-template-columns: 15rem minmax(0, 1fr) auto;
   gap: 0.5rem 2rem;
   align-items: start;
   padding-block: 1.75rem;
   border-top: 1px solid var(--line);
+}
+
+.project__context {
+  margin-top: 0.2rem;
+  font-size: 0.9375rem;
+  color: var(--slate);
 }
 
 .project__summary {
